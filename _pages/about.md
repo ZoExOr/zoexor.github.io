@@ -26,7 +26,7 @@ latest_posts:
 
 
 
-Hi there! I'm currently a Vision AI & Robotics intern at <a href='https://www.signify.com/global/our-company'>Signify</a> (formerly Philips Lighting), working on industrial robotic systems.
+Hi there! I'm currently a Vision AI & Robotics intern at <a href='https://www.signify.com/global/our-company'>Signify</a> (formerly Philips Lighting), working on industrial computer vision & robotic systems.
 
 I graduated cum laude from <a href='https://vu.nl/en/about-vu/more-about/rankings'>Vrije Universiteit Amsterdam</a> in July 2026 with a BSc in Computer Science (GPA: 8.8/10, WES equivalent: 3.95/4.00, thesis grade: 9.0/10).
 
