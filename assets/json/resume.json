@@ -1,7 +1,7 @@
 {
   "basics": {
-    "name": "Zoe Zhou",
-    "label": "BSc CS Graduate & TA  @VU Amsterdam | Robotics, AI",
+    "name": "Yijun (Zoe) Zhou",
+    "label": "Vision AI & Robotics Intern @Signify | BSc CS Graduate & TA @VU | Robotics",
     "email": "zhouyijun75 [at] gmail.com"
 
   },
@@ -13,27 +13,35 @@
       "area": "GPA: 8.8/10 (cum laude; 30 ECTS in Mathematics) · Thesis: 9.0/10",
       "studyType": "BSc Computer Science",
       "startDate": "2023-09-01",
-      "endDate": "2026-07-15",
-      "score": "8.8",
-      "courses": ""
+      "endDate": "2026-07-15"
     }
   ],
 
-  "work": [
+    "work": [
+      {
+        "name": "Signify (formerly Philips Lighting)",
+        "position": "Vision AI & Robotics Software Engineering Intern",
+        "url": "https://www.signify.com/global/our-company",
+        "startDate": "2026-10-19",
+        "endDate": "",
+        "highlights": [
+          "Working on vision AI and robotics for industrial applications."
+        ]
+      },
       {
         "name": "Faculty of Science, Vrije Universiteit Amsterdam",
-        "position": "Teaching Assistant (Onsite)",
-        "url": "",
+        "position": "Teaching Assistant",
+        "url": "https://vu.nl/",
         "startDate": "2026-09-01",
-        "endDate": "NOW",
+        "endDate": "2026-12-31",
         "highlights": [
-          "Selected to teach tutorials for 5 mathematics courses across the CS & AI programs during the 2026–2027 academic year, including Calculus 1, Statistical Methods for CS, Linear Algebra and Calculus for AI, Probability and Statistics for AI, and Linear Algebra for CS."
+          "Teaching undergraduate courses in Calculus 1, Statistical Methods for CS, and  Linear Algebra and Calculus for AI."
         ]
       },
 
       {
       "name": "Faculty of Science, Vrije Universiteit Amsterdam",
-      "position": "Teaching Assistant (Onsite)",
+      "position": "Teaching Assistant",
       "url": "",
       "startDate": "2026-02-01",
       "endDate": "2026-04-01",
@@ -44,18 +52,18 @@
 
     {
       "name": "Social AI Lab, Computer Science Department, Vrije Universiteit Amsterdam",
-      "position": "Research Intern (Onsite)",
+      "position": "Research Intern",
       "url": "https://socialai.nl/",
       "startDate": "2025-06-01",
       "endDate": "2025-12-01",
       "highlights": [
-        "Built and evaluated a VR controller-based teleoperation interface for human–robot interaction research."
+        "Built, evaluated, and open-sourced a VR controller-based teleoperation interface for human–robot interaction research."
       ]
     },
     
     {
       "name": "ImCare Biotech, Doylestown, PA, USA",
-      "position": "Data Engineer Intern (Remote)",
+      "position": "Data Engineer Intern",
       "url": "https://www.imcarebiotech.com/",
       "startDate": "2024-07-01",
       "endDate": "2024-09-30",
@@ -69,14 +77,19 @@
 
 
 
-  "publications": [
-    {
-      "name": "Static Is Not Enough: A Comparative Study of VR and SpaceMouse in Static and Dynamic Teleoperation Tasks",
-      "publisher": "HRI Companion '26: Companion Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction",
-      "releaseDate": "2025-01-12",
-      "url": "https://dl.acm.org/doi/10.1145/3776734.3794405"
-
-    }
-  ]
+"publications": [
+  {
+    "name": "Correct Me Not: Effects of Robot Motion Predictability on Human Correction Behavior",
+    "publisher": "HRI '27: 22nd ACM/IEEE International Conference on Human-Robot Interaction (Full Paper, CORE A*, 24.8% acceptance rate)",
+    "releaseDate": "2026-12-01",
+    "url": ""
+  },
+  {
+    "name": "Static Is Not Enough: A Comparative Study of VR and SpaceMouse in Static and Dynamic Teleoperation Tasks",
+    "publisher": "HRI Companion '26: Companion Proceedings of the 21st ACM/IEEE International Conference on Human-Robot Interaction (Late-Breaking Report)",
+    "releaseDate": "2026-01-12",
+    "url": "https://dl.acm.org/doi/10.1145/3776734.3794405"
+  }
+]
 
 }
