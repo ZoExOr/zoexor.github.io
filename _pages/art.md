@@ -1,9 +1,9 @@
 ---
 layout: page
-title: my drawings ;))
+title: my drawings 🐔
 permalink: /art/
 nav: true
-nav_title: my drawings ;))
+nav_title: my drawings 🐔
 nav_order: 8
 collection: art
 ---
