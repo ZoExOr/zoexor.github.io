@@ -31,7 +31,7 @@ ninja.data = [{
             window.location.href = "/cv/";
           },
         },{id: "nav-my-drawings",
-          title: "my drawings ;))",
+          title: "my drawings 🐔",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -400,6 +400,15 @@ ninja.data = [{
               window.location.href = "/books/shannon/";
             },},{id: "news-my-work-based-on-my-summer-research-at-social-ai-group-was-officially-accepted-by-hri-26-late-breaking-reports-track-thank-you-muhan-and-kim-for-your-support-and-guidance-throughout-the-research-sparkles-smile",
           title: 'My work based on my summer research at @ Social AI Group was...',
+          description: "",
+          section: "News",},{id: "news-graduated-cum-laude-from-vu-amsterdam-with-a-bsc-in-computer-science-gpa-8-8-10-and-received-a-9-0-10-for-my-bachelor-thesis",
+          title: 'Graduated cum laude from VU Amsterdam with a BSc in Computer Science (GPA:...',
+          description: "",
+          section: "News",},{id: "news-i-ve-joined-signify-at-high-tech-campus-eindhoven-as-a-vision-ai-amp-amp-robotics-software-engineering-intern-excited-to-work-on-vision-ai-and-robotics-for-industrial-applications-grateful-to-work-with-and-learn-from-an-incredibly-talented-and-supportive-team",
+          title: 'I’ve joined Signify at High Tech Campus Eindhoven as a Vision AI &amp;amp;amp;...',
+          description: "",
+          section: "News",},{id: "news-my-bachelor-thesis-has-been-accepted-as-a-first-author-full-paper-at-acm-ieee-hri-27-core-a-24-8-acceptance-rate-a-huge-thank-you-to-my-supervisor-kim-baraka-for-his-trust-freedom-and-guidance-throughout-this-research",
+          title: 'My bachelor thesis has been accepted as a first-author full paper at ACM/IEEE...',
           description: "",
           section: "News",},{id: "projects-vr2arm",
           title: 'VR2ARM',
